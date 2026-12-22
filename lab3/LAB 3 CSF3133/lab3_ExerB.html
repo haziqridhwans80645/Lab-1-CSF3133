@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Ticket Booking</title>
+</head>
+<body>
+  <!--
+    Error 1 (Line 1): Incomplete DOCTYPE declaration; changed to <!DOCTYPE html>.
+    Error 2 (Line 8): Misnested </h1> and </span> tags; fixed to <h1>e-Ticket <span>Your Campus Cinema</span></h1>.
+    Error 3 (Line 11): Used <span id="content"> as a block container; changed to <div id="content">.
+    Error 4 (Line 13): Missing semicolon in &amp; entity (&amp staff -> &amp; staff).
+    Error 5 (Lines 14-15): Form oninput expression was split/invalid and concatenated strings; fixed to Number(adult.value) + Number(child.value).
+    Error 6 (Line 18): Misspelled input type "emial"; changed to type="email".
+    Error 7 (Lines 22-25): <datalist id="movielist"> did not match list="movies" on #movie; changed id to "movies".
+    Error 8 (Lines 26-27): Number inputs lacked min="0".
+    Error 9 (Lines 30-31): Range slider had inverted min="5" and max="1"; fixed to min="1" max="5".
+    Error 10 (Line 32): <output for="adult kid"> referenced nonexistent id "kid"; fixed to "adult child".
+    Error 11 (Line 34): Misplaced <output> and extra closing tags outside the form/document; moved inside <form> and removed stray lines.
+    Error 12 (Line 38): Wrong entity casing &Copy; without semicolon; fixed to &copy;.
+  -->
+
+  <!-- Header Section -->
+  <div id="header">
+    <h1>e-Ticket <span>Your Campus Cinema</span></h1>
+  </div>
+
+  <!-- Navigation Section -->
+  <div id="nav">
+    <a href="#content">Book Ticket</a> |
+    <a href="#sidebar">Now Showing</a> |
+    <a href="#footer">Cinema Info</a>
+  </div>
+
+  <!-- Main Booking Content Section -->
+  <div id="content">
+    <h2>Book Your Ticket</h2>
+    <p>Promotion: tickets &lt; RM10 for students &amp; staff!</p>
+
+    <form action="booking.php" method="get" oninput="total.value = Number(adult.value) + Number(child.value); price.value = (Number(adult.value) * 12) + (Number(child.value) * 8)">
+      <p>
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name" required autofocus>
+      </p>
+
+      <p>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <!-- Added Phone Number and Show Time Inputs -->
+      <p>
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="01X-XXXXXXX" required>
+      </p>
+
+      <p>
+        <label for="date">Show date:</label>
+        <input type="date" id="date" name="date">
+      </p>
+
+      <p>
+        <label for="showtime">Show time:</label>
+        <input type="time" id="showtime" name="showtime">
+      </p>
+
+      <p>
+        <label for="movie">Movie:</label>
+        <input type="text" id="movie" name="movie" list="movies">
+        <datalist id="movies">
+          <option value="Space Rangers">
+          <option value="Kampung Comedy">
+          <option value="Pulau Misteri">
+        </datalist>
+      </p>
+
+      <p>
+        <label for="adult">Adult tickets (RM 12):</label>
+        <input type="number" id="adult" name="adult" min="0" value="0">
+      </p>
+
+      <p>
+        <label for="child">Child tickets (RM 8):</label>
+        <input type="number" id="child" name="child" min="0" value="0">
+      </p>
+
+      <p>
+        <label for="rating">Rate our service:</label>
+        <input type="range" id="rating" name="rating" min="1" max="5" value="3">
+      </p>
+
+      <p>
+        Total tickets: <output name="total" for="adult child">0</output>
+      </p>
+
+      <!-- Added Total Price Output -->
+      <p>
+        Total price (RM): <output name="price" for="adult child">0</output>
+      </p>
+
+      <input type="submit" value="Book Now">
+    </form>
+  </div>
+
+  <!-- Sidebar Section: Now Showing -->
+  <div id="sidebar">
+    <h2>Now Showing</h2>
+    <ul>
+      <li><strong>Space Rangers</strong> <span>(PG-13)</span> &mdash; <a href="#content">Trailer</a></li>
+      <li><strong>Kampung Comedy</strong> <span>(U)</span> &mdash; <a href="#content">Trailer</a></li>
+      <li><strong>Pulau Misteri</strong> <span>(18)</span> &mdash; <a href="#content">Trailer</a></li>
+    </ul>
+  </div>
+
+  <!-- Footer Section -->
+  <div id="footer">
+    <p>&copy; 2026 CineKampus. All rights reserved.</p>
+    <p>e-Ticket&reg; - Campus Cinema &lt; RM10 every Tuesday &amp; Wednesday</p>
+  </div>
+</body>
+</html>
