@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Course Feedback</title>
+</head>
+<body>
+  <!--
+    Error 1 (Line 10): </head> placed inside <body> instead of closing <header> with </header>.
+    Error 2 (Line 17): <td> used for Rating header instead of <th>.
+    Error 3 (Lines 21-22): Duplicate <tr> opening tag.
+    Error 4 (Lines 25-28): Week 2 row had extra/misaligned cells (<td>2</td> with <td colspan="3">).
+    Error 5 (Line 31): Missing closing </td> after "Semantic HTML".
+    Error 6 (Line 32): Week 3 row missing Rating cell.
+    Error 7 (Line 40): <label for="name"> did not match <input id="fullname">.
+    Error 8 (Lines 43, 45): Radio buttons used separate names ("good", "poor") instead of one shared group name.
+    Error 9 (Line 48): <label for="labs"> did not match <input id="lab">.
+    Error 10 (Line 49): Misspelled closing tag </from> instead of </form>.
+    Error 11 (Line 52): &copy; missing trailing semicolon.
+  -->
+
+  <!-- Header Section -->
+  <header>
+    <h1>CSF3133 Course Feedback</h1>
+  </header>
+
+  <!-- Navigation Section -->
+  <nav>
+    <a href="#results">Results</a> |
+    <a href="#comments">Student Comments</a> |
+    <a href="#form">Feedback Form</a>
+  </nav>
+
+  <!-- Feedback Summary Table Section -->
+  <section id="results">
+    <h2>Feedback Summary</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Week</th>
+          <th>Topic</th>
+          <th>Rating</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Introduction to HTML</td>
+          <td>4.5</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Tables and Forms</td>
+          <td>4.2</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Semantic HTML</td>
+          <td>4.0</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td rowspan="2">Mini Project</td>
+          <td>4.4</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>4.6</td>
+        </tr>
+        <tr>
+          <td colspan="2">Average Rating</td>
+          <td>4.3</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Student Comments Section -->
+  <section id="comments">
+    <h2>Student Comments</h2>
+    <article>
+      <h3>Farah Nabila</h3>
+      <p>The lab exercises on tables and semantic tags made debugging layout issues much clearer.</p>
+    </article>
+    <article>
+      <h3>Danial Hakim</h3>
+      <p>Starting the mini project early helped connect form validation with page structure.</p>
+    </article>
+  </section>
+
+  <!-- Feedback Form Section -->
+  <section id="form">
+    <h2>Give Your Feedback</h2>
+    <form action="submit_feedback.php" method="post">
+      <p>
+        <label for="fullname">Name:</label>
+        <input type="text" id="fullname" name="name">
+      </p>
+      <p>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+      </p>
+
+      <fieldset>
+        <legend>Overall rating</legend>
+        <input type="radio" id="good" name="rating" value="good">
+        <label for="good">Good</label>
+        <input type="radio" id="average" name="rating" value="average">
+        <label for="average">Average</label>
+        <input type="radio" id="poor" name="rating" value="poor">
+        <label for="poor">Poor</label>
+      </fieldset>
+
+      <p>
+        <input type="checkbox" id="lab" name="lab" value="yes">
+        <label for="lab">I attended all labs</label>
+      </p>
+
+      <fieldset>
+        <legend>Topics I want more practice on</legend>
+        <input type="checkbox" id="practice_tables" name="practice" value="tables">
+        <label for="practice_tables">Tables (colspan &amp; rowspan)</label>
+        <input type="checkbox" id="practice_forms" name="practice" value="forms">
+        <label for="practice_forms">Forms &amp; Labels</label>
+        <input type="checkbox" id="practice_semantic" name="practice" value="semantic">
+        <label for="practice_semantic">Semantic HTML &amp; Validation</label>
+      </fieldset>
+
+      <p>
+        <label for="section">Section / Group:</label>
+        <select id="section" name="section">
+          <option value="s1">Section 1</option>
+          <option value="s2">Section 2</option>
+          <option value="s3">Section 3</option>
+        </select>
+      </p>
+
+      <input type="submit" value="Submit">
+    </form>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>Copyright &copy; 2026 CSF3133</p>
+  </footer>
+</body>
+</html>

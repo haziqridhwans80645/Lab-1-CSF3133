@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>UMT FSKM CodeSprint 2026</title>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>UMT FSKM CodeSprint 2026</h1>
+    <p>One-Day Student Programming &amp; Career Workshop</p>
+  </header>
+
+  <!-- Navigation Section -->
+  <nav>
+    <a href="#about">About the Event</a> |
+    <a href="#schedule">Event Schedule</a> |
+    <a href="#register">Registration</a>
+  </nav>
+
+  <!-- About the Event Section -->
+  <section id="about">
+    <h2>About the Event</h2>
+    <article>
+      <h3>Morning Keynote: Practical Web Architecture</h3>
+      <p>Dr. Nurul Huda shares core practices for structuring accessible HTML documents and planning scalable student projects.</p>
+    </article>
+    <article>
+      <h3>Afternoon Track: Git &amp; Technical Interviews</h3>
+      <p>Industry mentors walk through portfolio reviews, pull-request workflows, and live coding expectations.</p>
+    </article>
+  </section>
+
+  <!-- Event Schedule Section -->
+  <section id="schedule">
+    <h2>Event Schedule</h2>
+    <table border="1">
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Activity</th>
+          <th>Venue</th>
+          <th>Person in Charge</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>08:30 - 09:00</td>
+          <td>Participant Check-In</td>
+          <td>Dewan Kuliah Utama</td>
+          <td>Aina Farhana</td>
+        </tr>
+        <tr>
+          <td>09:00 - 10:30</td>
+          <td>Opening Keynote</td>
+          <td rowspan="2">DKF 1</td>
+          <td>Dr. Nurul Huda</td>
+        </tr>
+        <tr>
+          <td>10:30 - 12:30</td>
+          <td>Hands-On HTML &amp; Git Lab</td>
+          <td>Luqman Hakim</td>
+        </tr>
+        <tr>
+          <td>12:30 - 14:00</td>
+          <td colspan="3">Lunch Break</td>
+        </tr>
+        <tr>
+          <td>14:00 - 16:00</td>
+          <td>Mini Hackathon Sprint</td>
+          <td>Makmal Komputer 2</td>
+          <td>Syafiqah Zulkifli</td>
+        </tr>
+        <tr>
+          <td>16:00 - 17:00</td>
+          <td>Demo Pitch &amp; Closing</td>
+          <td>Dewan Kuliah Utama</td>
+          <td>Event Committee</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Registration Form Section -->
+  <section id="register">
+    <h2>Registration</h2>
+    <form action="register.html" method="post">
+      <p>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" required>
+      </p>
+      <p>
+        <label for="matric">Matric Number:</label>
+        <input type="text" id="matric" name="matric" required>
+      </p>
+      <p>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <fieldset>
+        <legend>Year of Study</legend>
+        <input type="radio" id="year1" name="year" value="1">
+        <label for="year1">Year 1</label>
+        <input type="radio" id="year2" name="year" value="2">
+        <label for="year2">Year 2</label>
+        <input type="radio" id="year3" name="year" value="3">
+        <label for="year3">Year 3</label>
+        <input type="radio" id="year4" name="year" value="4">
+        <label for="year4">Year 4</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Sessions to Join</legend>
+        <input type="checkbox" id="sess_keynote" name="sessions" value="keynote">
+        <label for="sess_keynote">Opening Keynote</label>
+        <input type="checkbox" id="sess_lab" name="sessions" value="lab">
+        <label for="sess_lab">Hands-On HTML &amp; Git Lab</label>
+        <input type="checkbox" id="sess_hackathon" name="sessions" value="hackathon">
+        <label for="sess_hackathon">Mini Hackathon Sprint</label>
+      </fieldset>
+
+      <p>
+        <label for="programme">Programme / Faculty:</label>
+        <select id="programme" name="programme">
+          <option value="cs_se">B.Sc. Computer Science (Software Engineering)</option>
+          <option value="cs_ma">B.Sc. Computer Science (Mobile Computing)</option>
+          <option value="cs_analytics">B.Sc. Computer Science (Data Analytics)</option>
+          <option value="fskm_other">Other FSKM Programme</option>
+        </select>
+      </p>
+
+      <button type="submit">Register</button>
+    </form>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>Organised by FSKM Student Committee &copy; 2026 UMT</p>
+  </footer>
+</body>
+</html>
