@@ -1,0 +1,106 @@
+/* Base page and responsive container styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f8fa;
+  color: #1f2933;
+  width: 90%;
+  margin: 0 auto;
+  padding: 16px 0;
+}
+
+header,
+section,
+footer {
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+/* Headings and text decorations */
+h1 {
+  text-decoration: overline;
+  color: #0f4c5c;
+  font-size: 32px;
+}
+
+h2 {
+  text-decoration: underline;
+  color: #0f4c5c;
+  font-size: 24px;
+}
+
+/* Navigation bar */
+nav ul {
+  list-style-type: none;
+  margin: 0 0 18px 0;
+  padding: 0;
+  background-color: #0f4c5c;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: block;
+  padding: 12px 18px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  background-color: #e07a5f;
+}
+
+/* Link states in LVHA order */
+a:link {
+  color: #1d4ed8;
+}
+
+a:visited {
+  color: #6d28d9;
+}
+
+a:hover {
+  color: #c2410c;
+}
+
+a:active {
+  color: #b91c1c;
+}
+
+/* Destinations cards and pricing */
+#destinations .card {
+  border: 1px solid #94a3b8;
+  background-color: #f8fafc;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.price {
+  font-weight: bold;
+  color: #0f4c5c;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #64748b;
+  font-weight: normal;
+  margin-right: 6px;
+}
+
+/* Responsive media */
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Trip interest form */
+.trip-form {
+  background-color: #f1f5f9;
+  padding: 18px;
+  border: 1px solid #94a3b8;
+  width: 90%;
+}

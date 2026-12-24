@@ -1,0 +1,38 @@
+/* External navigation bar styles */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #1f2933;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: block;
+  padding: 10px 16px;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+nav a:hover {
+  background-color: #d97706;
+  color: #ffffff;
+}
+
+/* Responsive video scaling */
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Feedback form styling */
+.feedback-form {
+  background-color: #f9fafb;
+  border: 1px solid #cbd5e1;
+  padding: 16px;
+  width: 90%;
+}

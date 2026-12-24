@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>e-Café Campus</title>
+  <link rel="stylesheet" href="cafe.css">
+  <!-- Internal CSS for page-specific decorations, prices, and link states -->
+  <style>
+    h1 {
+      text-decoration: overline;
+    }
+
+    .highlight {
+      color: #c0392b;
+      font-weight: bold;
+    }
+
+    .old-price {
+      text-decoration: line-through;
+      color: #7f8c8d;
+      margin-right: 6px;
+    }
+
+    p {
+      color: #333333;
+      text-align: justify;
+    }
+
+    #intro {
+      font-size: 18px;
+      background-color: #fdebd0;
+      font-weight: bold;
+      color: #c0392b;
+      padding: 10px;
+    }
+
+    /* Link states in LVHA order so hover works on visited links */
+    a:link {
+      color: #1a5276;
+    }
+
+    a:visited {
+      color: #7d3c98;
+    }
+
+    a:hover {
+      color: #e67e22;
+    }
+
+    a:active {
+      color: #c0392b;
+    }
+  </style>
+</head>
+<body>
+  <!--
+    Error 1 (Line 5): Obsolete type="text/css" attribute on <style> and HTML comment inside <style> block.
+    Error 2 (Line 9): Invalid list-style-type value "no"; changed to "none".
+    Error 3 (Lines 14-15): Link states were out of order (a:hover before a:visited); reordered to LVHA.
+    Error 4 (Line 17): Invalid text-decoration value "overlined"; changed to "overline".
+    Error 5 (Line 22): Missing dot (.) on class selector "highlight".
+    Error 6 (Line 23): Missing colon in "color #333333".
+    Error 7 (Line 34): Broken anchor href="menu"; changed to href="#menu".
+    Error 8 (Lines 39-41): Unclosed <p class="intro"> and mismatched id="intro" vs class="intro".
+    Error 9 (Lines 43, 46): Duplicate id="item" on <article> elements; changed to class="item".
+    Error 10 (Lines 54-55): Missing controls attribute on <video> and invalid type="mp4" on <source>; changed to type="video/mp4".
+  -->
+
+  <!-- Header Section -->
+  <header>
+    <h1>e-Café Campus</h1>
+  </header>
+
+  <!-- Navigation Section -->
+  <nav>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Today's Menu</h2>
+    <p id="intro">Freshly brewed coffee and local delights every day.</p>
+    <article class="item">
+      <h3>Kopi Tarik</h3>
+      <p>Only <span class="old-price">RM 4.50</span> <span class="highlight">RM 3.50</span></p>
+    </article>
+    <article class="item">
+      <h3>Nasi Lemak</h3>
+      <p>Only <span class="old-price">RM 6.50</span> <span class="highlight">RM 5.00</span></p>
+    </article>
+  </section>
+
+  <!-- Video Section -->
+  <section id="video">
+    <h2>Watch Our Story</h2>
+    <figure>
+      <video width="400" height="300" controls>
+        <source src="cafe.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>Morning prep and campus favourites at e-Café.</figcaption>
+    </figure>
+  </section>
+
+  <!-- Feedback Form Section -->
+  <section id="feedback">
+    <h2>Customer Feedback</h2>
+    <form class="feedback-form" action="#" method="get">
+      <p>
+        <label for="fb_name">Name:</label><br>
+        <input type="text" id="fb_name" name="name" required>
+      </p>
+
+      <p>
+        <label for="fb_email">E-mail:</label><br>
+        <input type="email" id="fb_email" name="email" required>
+      </p>
+
+      <fieldset>
+        <legend>Visit Type</legend>
+        <input type="radio" id="visit_dine" name="visit_type" value="dine-in">
+        <label for="visit_dine">Dine-in</label>
+        <input type="radio" id="visit_takeaway" name="visit_type" value="take-away">
+        <label for="visit_takeaway">Take-away</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Favourite Items</legend>
+        <input type="checkbox" id="fav_kopi" name="fav_items" value="kopi_tarik">
+        <label for="fav_kopi">Kopi Tarik</label>
+        <input type="checkbox" id="fav_nasi" name="fav_items" value="nasi_lemak">
+        <label for="fav_nasi">Nasi Lemak</label>
+        <input type="checkbox" id="fav_roti" name="fav_items" value="roti_canai">
+        <label for="fav_roti">Roti Canai</label>
+      </fieldset>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer Section -->
+  <footer id="contact">
+    <p>&copy; 2026 e-Café Campus</p>
+    <p>e-Ticket&reg; - Campus Cinema &lt; RM10 every Tuesday &amp; Wednesday</p>
+    <address>
+      Email: <a href="mailto:ecafe@umt.edu.my">ecafe@umt.edu.my</a>
+    </address>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visit Terengganu</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Page-specific internal CSS -->
+  <style>
+    .center {
+      text-align: center;
+    }
+
+    .caption {
+      font-style: italic;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header Section -->
+  <header>
+    <h1>Visit Terengganu</h1>
+    <p class="center">Islands, Heritage &amp; Coastal Escapes</p>
+  </header>
+
+  <!-- Navigation Section -->
+  <nav>
+    <ul>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#video">Video</a></li>
+      <li><a href="#trip">Trip Interest</a></li>
+    </ul>
+  </nav>
+
+  <!-- Destinations Section -->
+  <section id="destinations">
+    <h2>Top Destinations</h2>
+    <p>
+      Seats filled for the upcoming student tour:
+      <meter min="0" max="40" value="28">28 of 40 seats filled</meter>
+      <span>(28 / 40)</span>
+    </p>
+
+    <article class="card">
+      <h3>Pulau Redang</h3>
+      <p>Crystal-clear waters, coral snorkelling spots, and white sandy beaches.</p>
+      <p class="price"><span class="old-price">RM 450</span> RM 340</p>
+    </article>
+
+    <article class="card">
+      <h3>Pulau Perhentian</h3>
+      <p>Relaxed island trails, sea turtle sightings, and sunset viewpoints.</p>
+      <p class="price"><span class="old-price">RM 390</span> RM 295</p>
+    </article>
+
+    <article class="card">
+      <h3>Kuala Terengganu Heritage Trail</h3>
+      <p>Riverfront markets, traditional songket workshops, and local keropok lekor stops.</p>
+      <p class="price"><span class="old-price">RM 180</span> RM 125</p>
+    </article>
+  </section>
+
+  <!-- Video Section -->
+  <section id="video">
+    <h2>Promotional Video</h2>
+    <figure class="center">
+      <video width="640" height="360" controls>
+        <source src="terengganu.mp4" type="video/mp4">
+        Your browser does not support the HTML5 video tag.
+      </video>
+      <figcaption class="caption">Highlights from Terengganu's islands and coastal towns.</figcaption>
+    </figure>
+  </section>
+
+  <!-- Trip Interest Form Section -->
+  <section id="trip">
+    <h2>Trip Interest Form</h2>
+    <form class="trip-form" action="#" method="get">
+      <p>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required>
+      </p>
+
+      <p>
+        <label for="email">E-mail:</label><br>
+        <input type="email" id="email" name="email" required>
+      </p>
+
+      <fieldset>
+        <legend>Traveller Type</legend>
+        <input type="radio" id="type_student" name="traveller_type" value="student">
+        <label for="type_student">Student</label>
+        <input type="radio" id="type_staff" name="traveller_type" value="staff">
+        <label for="type_staff">Staff</label>
+        <input type="radio" id="type_public" name="traveller_type" value="public">
+        <label for="type_public">Public</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Interests</legend>
+        <input type="checkbox" id="int_islands" name="interests" value="islands">
+        <label for="int_islands">Islands</label>
+        <input type="checkbox" id="int_food" name="interests" value="food">
+        <label for="int_food">Food</label>
+        <input type="checkbox" id="int_culture" name="interests" value="culture">
+        <label for="int_culture">Culture</label>
+        <input type="checkbox" id="int_nature" name="interests" value="nature">
+        <label for="int_nature">Nature</label>
+      </fieldset>
+
+      <button type="submit">Submit Interest</button>
+    </form>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <p>&copy; 2026 Terengganu Tourism Promotion</p>
+    <address>
+      Contact: <a href="mailto:info@visitterengganu.my">info@visitterengganu.my</a>
+    </address>
+  </footer>
+</body>
+</html>
