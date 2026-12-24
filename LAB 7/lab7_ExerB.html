@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+  <!-- Fixed Left Side Navigation -->
+  <nav class="sidenav" aria-label="Club sections">
+    <a href="#about">About</a>
+    <a href="#coach">Coach</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <!-- Main Content Offset From Side Navigation -->
+  <div class="main-content">
+    <!-- Hero Banner with Semi-Transparent Overlay -->
+    <header class="hero">
+      <img src="banner1.jpg" alt="KampusFit members training together">
+      <div class="hero-overlay">
+        <h1>KampusFit Club</h1>
+        <p>Build strength, stamina, and campus community.</p>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="card-section">
+      <h2>About KampusFit</h2>
+      <p>
+        KampusFit runs evening conditioning, mobility drills, and beginner-friendly group
+        sessions for students and staff across campus.
+      </p>
+    </section>
+
+    <!-- Coach Profile Card Section -->
+    <section id="coach" class="card-section">
+      <h2>Meet Your Coach</h2>
+      <div class="profile-card">
+        <img src="coach.jpg" alt="Coach Amirul Hakim" class="avatar">
+        <h3>Amirul Hakim</h3>
+        <p class="role">Head Strength &amp; Conditioning Coach</p>
+        <p>Certified fitness instructor with 7 years of collegiate athletic coaching experience.</p>
+        <div class="social-links">
+          <a href="#coach">Instagram</a>
+          <a href="#coach">YouTube</a>
+          <a href="#coach">LinkedIn</a>
+        </div>
+        <button type="button" id="contactBtn">Contact</button>
+        <p id="contactInfo"></p>
+      </div>
+    </section>
+
+    <!-- Join Form Over Background Image -->
+    <section id="join" class="join-section">
+      <div class="join-backdrop">
+        <h2>Join KampusFit</h2>
+
+        <!-- Completion Progress Bar -->
+        <div class="progress-wrapper">
+          <div class="progress-container">
+            <div class="progress-bar" id="formBar">0%</div>
+          </div>
+          <p id="formStatus">0% completed</p>
+        </div>
+
+        <form class="signup-form" id="membershipForm" action="#" method="get">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" class="track-field" required>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" class="track-field" required>
+
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="track-field" required>
+
+          <label for="activity">Preferred Activity</label>
+          <select id="activity" name="activity" class="track-field" required>
+            <option value="">-- Select Activity --</option>
+            <option value="hiit">HIIT Circuit</option>
+            <option value="strength">Strength Training</option>
+            <option value="running">Track &amp; Endurance</option>
+            <option value="mobility">Yoga &amp; Mobility</option>
+          </select>
+
+          <button type="submit">Submit Membership</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <script src="lab7_ExerB.js"></script>
+</body>
+</html>

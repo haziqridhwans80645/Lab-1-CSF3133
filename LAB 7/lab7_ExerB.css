@@ -1,0 +1,208 @@
+/* Smooth scrolling and base layout */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+/* Fixed side navigation without covering content */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 180px;
+  height: 100%;
+  background-color: #0f172a;
+  padding-top: 24px;
+  box-sizing: border-box;
+}
+
+.sidenav a {
+  display: block;
+  color: #f8fafc;
+  text-decoration: none;
+  padding: 12px 18px;
+}
+
+.sidenav a:hover {
+  background-color: #ea580c;
+}
+
+.main-content {
+  margin-left: 180px;
+}
+
+/* Full-width banner with semi-transparent overlay */
+.hero {
+  position: relative;
+}
+
+.hero img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(15, 23, 42, 0.72);
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 28px;
+  border-radius: 6px;
+}
+
+.hero-overlay h1,
+.hero-overlay p {
+  margin: 0;
+}
+
+.hero-overlay p {
+  margin-top: 8px;
+}
+
+/* Content cards */
+.card-section {
+  padding: 28px;
+  background-color: #ffffff;
+  margin: 20px;
+  border-radius: 6px;
+}
+
+.profile-card {
+  max-width: 340px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #f9fafb;
+}
+
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.role {
+  color: #ea580c;
+  font-weight: bold;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 12px 0 16px 0;
+}
+
+.social-links a {
+  color: #0f172a;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+/* Form over background image */
+.join-section {
+  background-image: url("gym-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 40px 20px;
+}
+
+.join-backdrop {
+  max-width: 540px;
+  margin: 0 auto;
+  background-color: rgba(15, 23, 42, 0.82);
+  color: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.progress-container {
+  background-color: rgba(255, 255, 255, 0.25);
+  height: 22px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  width: 0%;
+  height: 100%;
+  background-color: #22c55e;
+  color: #052e16;
+  font-weight: bold;
+  font-size: 13px;
+  line-height: 22px;
+  text-align: center;
+  transition: width 0.2s ease;
+}
+
+.signup-form label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.signup-form input,
+.signup-form select {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 4px;
+}
+
+.signup-form button,
+#contactBtn {
+  margin-top: 16px;
+  padding: 10px 18px;
+  background-color: #ea580c;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.signup-form button:hover,
+#contactBtn:hover {
+  background-color: #c2410c;
+}
+
+/* Responsive adjustments for narrow screens */
+@media (max-width: 767px) {
+  .sidenav {
+    position: static;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    padding-top: 0;
+  }
+
+  .main-content {
+    margin-left: 0;
+  }
+
+  .join-section {
+    padding: 20px 12px;
+  }
+
+  .join-backdrop {
+    padding: 16px;
+  }
+}
