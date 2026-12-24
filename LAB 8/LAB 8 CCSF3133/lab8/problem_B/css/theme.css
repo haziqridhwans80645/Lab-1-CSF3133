@@ -1,0 +1,102 @@
+/* Theme custom properties */
+:root {
+    --bs-primary: #6D28D9;
+    --bs-primary-rgb: 109, 40, 217;
+    --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+/* Headings typography and paragraph rhythm */
+h1, h2, h3, .navbar-brand {
+    font-family: "Space Grotesk", Arial, sans-serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Navigation bar styling */
+.bg-store-purple {
+    background-color: #6D28D9;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+.navbar .nav-link.active {
+    color: #FBBF24;
+    border-bottom: 2px solid #FBBF24;
+}
+
+/* Hero cover section */
+.hero-banner {
+    background-image: linear-gradient(120deg, #4C1D95, #6D28D9 55%, #312E81);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+}
+
+/* Product cards and hover elevation */
+.card {
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-thumb {
+    height: 150px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.thumb-mouse {
+    background: linear-gradient(135deg, #A78BFA, #5B21B6);
+}
+
+.thumb-hub {
+    background: linear-gradient(135deg, #FBBF24, #7C3AED);
+}
+
+.thumb-stand {
+    background: linear-gradient(135deg, #93C5FD, #1E1B4B);
+}
+
+/* Branded action button */
+.btn-store {
+    background-color: #FBBF24;
+    border-color: #FBBF24;
+    color: #111827;
+    font-weight: 600;
+}
+
+.btn-store:hover {
+    background-color: #F59E0B;
+    border-color: #F59E0B;
+    color: #111827;
+}
+
+/* Section heading underline */
+.section-title {
+    display: inline-block;
+    padding-bottom: 6px;
+    border-bottom: 3px solid #FBBF24;
+}
+
+/* Footer */
+footer {
+    background-color: #212529;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}

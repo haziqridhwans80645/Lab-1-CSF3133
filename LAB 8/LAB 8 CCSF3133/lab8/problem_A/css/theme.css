@@ -1,0 +1,129 @@
+/* Bootstrap 5 theme variable overrides */
+:root {
+    --brand: #0E7490;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-color: #22333B;
+    --bs-body-font-family: "Plus Jakarta Sans", Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+/* Brand surfaces */
+.bg-brand-dark {
+    background-color: var(--brand-dark);
+}
+
+.bg-brand-sand {
+    background-color: var(--brand-sand);
+}
+
+/* Custom branded button */
+.btn-resort {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: #1A242B;
+    font-weight: 600;
+}
+
+.btn-resort:hover,
+.btn-resort:focus {
+    background-color: #DDA032;
+    border-color: #DDA032;
+    color: #1A242B;
+}
+
+/* Section headings with accent underline */
+.section-heading {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.section-heading::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    margin-top: 8px;
+    background-color: var(--brand-accent);
+}
+
+.section-heading-center::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hero carousel backgrounds */
+.hero-slide {
+    min-height: 440px;
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-slide-1 {
+    background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.85), rgba(14, 116, 144, 0.72));
+}
+
+.hero-slide-2 {
+    background-image: linear-gradient(120deg, rgba(11, 60, 73, 0.88), rgba(242, 181, 68, 0.45));
+}
+
+.hero-slide-3 {
+    background-image: linear-gradient(120deg, rgba(34, 51, 59, 0.88), rgba(14, 116, 144, 0.7));
+}
+
+.hero-overlay {
+    min-height: 440px;
+    padding: 48px 16px;
+}
+
+.hero-title,
+.hero-subtitle {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+/* Room cards */
+.room-thumb {
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-thumb-garden {
+    background-image: linear-gradient(135deg, #76B5C5, #0E7490);
+}
+
+.room-thumb-sea {
+    background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-thumb-chalet {
+    background-image: linear-gradient(135deg, #A3C6D4, #0B3C49);
+}
+
+/* Footer links */
+.footer-link {
+    color: rgba(255, 255, 255, 0.75);
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: var(--brand-accent);
+    text-decoration: underline;
+}
+
